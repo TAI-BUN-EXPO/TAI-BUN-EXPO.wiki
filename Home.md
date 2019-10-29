@@ -10,4 +10,7 @@
 ### 壓縮
 ```
 src/too$ find . -name '2019*png' -exec convert {} -resize 50% {}.jpg \;
+src/SikanPioToo$ find . -name '2019*jpg' -exec convert {} -resize 128x128 {}.se \;
+src/SikanPioToo$ rename 's/^(.*).se/se_$1/g' *se
+
 ```
