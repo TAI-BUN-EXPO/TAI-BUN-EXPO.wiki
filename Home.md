@@ -6,3 +6,8 @@
 * Nâ: #52bce4
 * Kam: #ff931e
 * Phú: #202020
+
+### 壓縮
+```
+src/too$ find . -name '2019*png' -exec convert {} -resize 50% {}.jpg \;
+```
