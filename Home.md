@@ -5,6 +5,7 @@
 * Tshenn: #7ac943
 * Tsuí-nâ: #3cc4e4
 * Nâ: #52bce4
+* N̂g: #fcb040
 * Kam: #ff931e
 * Phú: #202020
 
